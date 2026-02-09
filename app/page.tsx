@@ -6,6 +6,8 @@ import HowItWorks from "@/components/sections/HowItWorks";
 import WhyUs from "@/components/sections/WhyUs";
 import { useEffect } from "react";
 
+import { WaitlistProvider } from "@/contexts/WaitlistContext";
+
 export default function Home() {
   useEffect(() => {
     // Refresh AOS animations when component mounts
@@ -29,12 +31,14 @@ export default function Home() {
   }, []);
 
   return (
-    <main className="container mx-auto" data-aos-easing="ease-out-cubic">
-      <Hero />
-      <HowItWorks />
-      <WhyUs />
-      <BuiltForEveryone />
-      <Faq />
-    </main>
+    <WaitlistProvider>
+      <main className="container mx-auto" data-aos-easing="ease-out-cubic">
+        <Hero />
+        <HowItWorks />
+        <WhyUs />
+        <BuiltForEveryone />
+        <Faq />
+      </main>
+    </WaitlistProvider>
   );
 }
