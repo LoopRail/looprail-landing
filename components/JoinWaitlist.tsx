@@ -1,5 +1,5 @@
-"use client";
 import { useState, useEffect } from "react";
+import { useWaitlist } from "@/contexts/WaitlistContext";
 
 const JoinWaitlist = ({ className }: {id?:string, className?: string }) => {
   const [email, setEmail] = useState("");
@@ -7,6 +7,7 @@ const JoinWaitlist = ({ className }: {id?:string, className?: string }) => {
   const [loading, setLoading] = useState(false);
   const [message, setMessage] = useState("");
   const [showModal, setShowModal] = useState(false);
+  const { isSubmittedSuccessfully, setIsSubmittedSuccessfully } = useWaitlist();
 
   useEffect(() => {
     if (showModal) {
@@ -47,6 +48,7 @@ const JoinWaitlist = ({ className }: {id?:string, className?: string }) => {
         setEmail("");
         setFirstName("");
         setShowModal(false);
+        setIsSubmittedSuccessfully(true);
       } else {
         setMessage(data.error || "Something went wrong. Please try again.");
       }
@@ -64,24 +66,30 @@ const JoinWaitlist = ({ className }: {id?:string, className?: string }) => {
       data-aos="fade-up"
       data-aos-delay="600"
     >
-      <form onSubmit={handleInitialSubmit}>
-        <input
-          type="email"
-          placeholder="Email address"
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          className="w-full p-3 lg:p-5 bg-[#D7D7D780] rounded-xl text-[14px] lg:text-[16px]"
-          required
-        />
-        <button
-          type="submit"
-          disabled={loading}
-          className="absolute right-1 lg:right-2 inline-flex p-2 lg:p-3 rounded-xl top-1 lg:top-2 bg-[#5D26FF] text-white"
-        >
-          {loading ? "Processing..." : "Get Early Access"}
-        </button>
-      </form>
-      {message && <p className="mt-2 text-sm text-white">{message}</p>}
+      {isSubmittedSuccessfully ? (
+        <div className="flex items-center justify-center p-5 rounded-xl bg-[#5D26FF] text-white text-lg">
+          Thanks for joining the waitlist!
+        </div>
+      ) : (
+        <form onSubmit={handleInitialSubmit}>
+          <input
+            type="email"
+            placeholder="Email address"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            className="w-full p-3 lg:p-5 bg-[#D7D7D780] rounded-xl text-[14px] lg:text-[16px]"
+            required
+          />
+          <button
+            type="submit"
+            disabled={loading}
+            className="absolute right-1 lg:right-2 inline-flex p-2 lg:p-3 rounded-xl top-1 lg:top-2 bg-[#5D26FF] text-white"
+          >
+            {loading ? "Processing..." : "Get Early Access"}
+          </button>
+        </form>
+      )}
+      {message && !isSubmittedSuccessfully && <p className="mt-2 text-sm text-white">{message}</p>}
 
       {/* Modal */}
       {showModal && (
