@@ -34,7 +34,7 @@ const Footer = () => {
         <div data-aos="fade-up" data-aos-delay="400">
           <h3 className="font-dm-sans font-bold text-lg mb-4">Legal</h3>
           <ul className="space-y-2">
-            <li><Link href="#" className="text-gray-600 hover:text-[#5D26FF]">Privacy Policy</Link></li>
+            <li><Link href="/privacy-policy" className="text-gray-600 hover:text-[#5D26FF]">Privacy Policy</Link></li>
             <li><Link href="#" className="text-gray-600 hover:text-[#5D26FF]">Terms of Service</Link></li>
             <li><Link href="#" className="text-gray-600 hover:text-[#5D26FF]">Compliance</Link></li>
           </ul>
