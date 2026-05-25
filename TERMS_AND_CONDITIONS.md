@@ -1,193 +1,456 @@
-# Terms and Conditions
+# LOOPRAIL TERMS & CONDITIONS OF SERVICE
 
-**Last updated: April 27, 2026**
+**Effective Date:** April 27, 2026
+**Last Updated:** April 27, 2026 (Version 2.0)
 
-These Terms and Conditions ("Terms") constitute a binding agreement between you ("User", "you", or "your") and Looprail ("Looprail", "the Company", "we", "our", or "us") governing your use of our mobile application, digital wallets, and all related products and services (collectively, the "Services").
-
-By using any of our Services, you acknowledge that you have read, understood, and accepted the terms, conditions, notices, and disclaimers contained in this document and in our Privacy Policy.
-
----
-
-## Who We Are
-
-Looprail is a financial technology company that provides users with digital wallet infrastructure and payment solutions. Our Services allow users to fund wallets with supported assets, withdraw funds to bank accounts, and manage their finances through a secure, regulated platform.
-
-Looprail operates in compliance with applicable financial laws and regulations and implements processes to conform to Anti-Money Laundering (AML) and Combating the Financing of Terrorism (CFT) requirements of financial regulators and law enforcement agencies.
-
----
-
-## Eligibility
-
-To access and use the Looprail platform, you must acknowledge and agree to the following conditions:
-
-- You must create an account using complete, truthful, and up-to-date personal information.
-- You must be 18 years of age or older.
-- You must have the legal capacity to enter into a binding contract under the laws of your jurisdiction.
-- Access must not be through automated or non-human means (e.g., bots or scripts).
-- You agree to undergo identity verification (KYC) and data security checks as required by Looprail.
-- You agree to comply with these Terms and all applicable laws and regulations.
-- You must not be located in, or a national or resident of, any jurisdiction where use of the Services is prohibited by applicable law.
+> **PLAIN-LANGUAGE SUMMARY — Please read this before anything else**
+> 1. Looprail is a digital wallet and payment platform — not a bank.
+> 2. You must be 18+ and pass identity verification (KYC) to use the full service.
+> 3. Transactions may be irreversible. Always double-check recipient details before confirming.
+> 4. We do not give investment advice or guarantee any financial outcome.
+> 5. We may freeze or report accounts to comply with Nigerian financial regulations.
+> 6. If your account is closed, any available balance will be returned to you (see Section 15).
+> 7. If something goes wrong, contact us first — we aim to resolve all issues within 5 business days.
+>
+> *This summary is for quick reference only. The full terms below are the legally binding agreement.*
 
 ---
 
-## Restricted Jurisdictions
+## 1. Introduction
 
-Looprail Services are not available in jurisdictions restricted by our compliance and verification partners. These include, but are not limited to:
+These Terms and Conditions ("Terms") form a legally binding agreement between you ("User", "you", or "your") and Looprail ("we", "our", or "us"), governing your access to and use of our mobile application, digital wallets, and all related products and services (collectively, the "Services").
 
-Belarus, Burundi, Central African Republic, Cuba, Iran, Libya, Myanmar (Burma), North Korea, Russia, Somalia, South Sudan, Sudan, Syrian Arab Republic, Ukraine, Venezuela, Zimbabwe, and any other jurisdictions listed or updated by our third-party verification providers in line with international sanctions requirements.
+By creating an account or using any part of our Services, you confirm that you have read, understood, and agreed to these Terms. If you do not agree, you must not use the Services.
 
----
-
-## Assumption of Risk
-
-Users acknowledge that the use of digital assets and blockchain-based transactions inherently carries operational, market, and technological risks, including but not limited to price volatility, liquidity fluctuations, and transaction delays. Users also understand and accept the cybersecurity risks associated with online financial platforms.
-
-You are responsible for safeguarding your account credentials, PIN, and device. Looprail will not be liable for unauthorised access resulting from your negligence, including the sharing of passwords or PINs.
-
-By accessing or transacting on the Looprail platform, you expressly agree that you assume full responsibility for your financial decisions. Looprail shall not be held liable for any loss, damage, or liability arising directly or indirectly from such activities.
+These Terms should be read alongside our [Privacy Policy](./PRIVACY_POLICY.md), which is incorporated by reference and forms part of this agreement.
 
 ---
 
-## Account Creation and Verification (KYC)
+## 2. Who We Are
 
-**Account Creation:** To access Looprail Services, you must download the mobile application and create an account. Registration requires a valid email address, which will be verified through a One-Time Password (OTP). Disposable or temporary email addresses are not permitted.
+Looprail is a financial technology (fintech) company that provides digital wallet infrastructure and payment solutions. Our Services enable users to fund wallets, store value, transfer funds, make withdrawals to bank accounts, and manage financial transactions through a secure, compliance-driven platform.
 
-**Identity Verification (KYC):** To comply with applicable legal and regulatory requirements, all users are required to complete identity verification before their wallet can be fully accessed. This process involves the submission of valid identification documents and is essential to ensuring the lawful, secure, and responsible use of our Services.
+Looprail operates in accordance with applicable Nigerian financial regulations and implements Anti-Money Laundering (AML) and Combating the Financing of Terrorism (CFT) procedures as required by law.
 
-**Required Information:**
-- Full name (first and last name)
-- Date of birth
-- Phone number
-- Email address
-- Residential address (street, city, state, postal code, country)
-- Gender
-
-**Accepted Identification Documents:**
-- Passport
-- National Identity document
-- Driver's licence
-- Residency permit
+**Important:** Looprail is not a bank or deposit-taking institution. We do not provide savings accounts, loans, or investment products. Funds held in your wallet are not covered by the Nigerian Deposit Insurance Corporation (NDIC) guarantee scheme.
 
 ---
 
-## Use of Services
+## 3. Eligibility
 
-Looprail operates as a digital payment and wallet service provider. The platform's functions are limited to enabling users to store, fund, and withdraw assets through a regulated and compliant payment infrastructure.
+To create an account and use our Services, you must meet all of the following criteria:
 
-The specific services available to users include:
+- **Age:** You must be at least 18 years old.
+- **Legal capacity:** You must have the legal capacity to enter into a binding contract under applicable law.
+- **Accurate information:** All information you provide must be accurate, current, and complete.
+- **KYC compliance:** You must successfully complete identity verification when required.
+- **Jurisdiction:** You must not be located in, a citizen of, or otherwise associated with a restricted jurisdiction (see Section 5).
+- **Lawful use:** You must use the Services only for lawful purposes.
 
-- **Wallet Funding (Deposits):** Users may fund their Looprail wallets using supported assets or approved payment methods via our integrated payment partners.
-- **Withdrawals:** Users may withdraw funds from their Looprail wallet to a verified bank account. Completion of KYC verification is required before withdrawals can be processed.
-- **Transaction History:** Users may view a full history of their deposits, withdrawals, and wallet activity within the application.
-- **Notifications:** Users may receive push notifications and email notifications for account activity, subject to their notification preferences.
-
----
-
-## Fees and Charges
-
-Looprail is committed to transparency in its fee structure. Certain services may attract fees, including but not limited to:
-
-- Currency conversion fees
-- Third-party payment processing fees (e.g., fees charged by Paystack or Paycrest)
-- Cross-border transaction fees
-- Any other fees disclosed to you at the time of the transaction
-
-All applicable fees will be clearly communicated before a transaction is confirmed. Looprail reserves the right to update its fee schedule with reasonable notice.
+We reserve the right to refuse access to any person who does not meet these criteria, without being required to give a reason.
 
 ---
 
-## User Responsibilities and Prohibited Conduct
+## 4. Account Creation & Security
 
-Users must maintain the confidentiality of their account credentials, PIN, and access devices. The use of Looprail for any illegal, fraudulent, or unethical activity is strictly prohibited. This includes, but is not limited to:
+### 4.1 Creating Your Account
 
-- Money laundering, terrorism financing, or any transaction that violates AML/CFT laws
-- Funding or supporting gambling, narcotics, weapons, or human trafficking
-- Engaging in fraudulent chargebacks, scams, or impersonation of Looprail or third parties
-- Circumventing identity verification or transaction monitoring procedures
-- Using the platform in any manner that could damage, disable, or impair the Services
-- Providing false, inaccurate, or misleading information during registration or verification
+To access the Services, you must register for an account by providing your name, email address, phone number, and other information we may reasonably request. You agree that all information you provide is truthful and that you will keep it up to date.
 
----
+One person may hold only one active account. Creating duplicate or fictitious accounts is prohibited and may result in immediate termination of all associated accounts.
 
-## Third-Party Services
+### 4.2 Your Security Responsibilities
 
-Looprail integrates with third-party service providers to deliver its Services. These include:
+You are solely responsible for:
 
-- **Paystack** — payment processing and bank transfers
-- **Paycrest** — additional payment processing and off-ramp services
-- **Blnk (Ledger Service)** — financial ledger and transaction management
-- **Blockrader** — crypto wallet infrastructure
-- **Firebase (FCM)** — push notifications
-- **Resend** — transactional email delivery
+- **Keeping credentials confidential:** Do not share your password, PIN, or OTP with anyone — including anyone claiming to be a Looprail employee.
+- **Securing your device:** Ensure that your phone or device is adequately secured, especially where biometric authentication is enabled.
+- **Authorising all activity:** All activity carried out under your account credentials is assumed to be authorised by you unless you notify us otherwise.
+- **Reporting compromise promptly:** If you believe your account has been accessed without your authorisation, contact us immediately at security@looprail.xyz.
 
-Your use of these third-party services is subject to their respective terms and privacy policies. Looprail is not responsible for the actions, content, or policies of these third parties.
+### 4.3 Our Security Measures
+
+We implement industry-standard security including password hashing (Argon2), TLS-encrypted communications, session invalidation on logout, account lockout after repeated failed attempts, and device-level biometric authentication. Full details are in our Privacy Policy.
 
 ---
 
-## Disclaimer of Warranties
+## 5. Restricted Jurisdictions
 
-The Services offered by Looprail are provided on an "as is" and "as available" basis, without any express or implied warranties of any kind. Looprail does not warrant or guarantee that the platform or any of its features will be error-free, uninterrupted, or completely secure from unauthorised access, hacking, or data breaches.
+The Services are not available to users who are located in, citizens of, or otherwise connected to jurisdictions that are subject to international sanctions, export controls, or regulatory restrictions.
 
-By accessing or using Looprail, users expressly acknowledge and agree that they do so at their own risk. Looprail, its affiliates, officers, employees, and partners shall not be held liable for any direct, indirect, incidental, consequential, or special damages or losses arising from the use, inability to use, or reliance upon Looprail's Services.
+| Category | Jurisdiction / Entity |
+|---|---|
+| OFAC Sanctioned Countries | Iran, North Korea, Cuba, Syria, Russia, Belarus |
+| EU / UN Sanctions List | Any jurisdiction subject to active UN or EU comprehensive sanctions |
+| Other restrictions | Any country or region where Looprail determines that providing financial services would violate applicable law |
 
----
-
-## Limitation of Liability
-
-To the fullest extent permitted by applicable law, Looprail, its affiliates, directors, officers, employees, and agents shall not be liable for any indirect, incidental, consequential, exemplary, special, or punitive damages arising out of or in connection with the use or inability to use the Services, including but not limited to loss of funds, loss of data, or loss of business opportunity.
-
----
-
-## Dispute Resolution
-
-Users who experience issues, discrepancies, or dissatisfaction with any Looprail service are encouraged to first contact our Customer Support Team through the official in-app support channel or via email at **support@looprail.xyz**.
-
-All complaints or dispute notifications must include sufficient details — such as the transaction reference, date, and a clear description of the issue — to enable effective review and resolution. We will endeavour to resolve disputes within a reasonable timeframe.
+This list may be updated at any time to reflect changes in applicable sanctions regimes. By using the Services, you confirm that you are not subject to any of these restrictions. We reserve the right to block access and freeze accounts where we have reason to believe a restriction applies.
 
 ---
 
-## Intellectual Property
+## 6. Identity Verification (KYC)
 
-All content, features, branding, and functionality of the Looprail platform — including but not limited to the application, design, text, graphics, and software — are owned by or licensed to Looprail and are protected by applicable intellectual property laws. You may not reproduce, distribute, or create derivative works without our express written permission.
+We are required by law to verify the identity of our users. To access the full functionality of the Services, you must complete our Know Your Customer (KYC) verification process, which may include providing:
 
----
+- Government-issued photo ID (e.g., NIN, passport, driver's licence)
+- Proof of address (e.g., utility bill, bank statement)
+- A selfie or liveness check
+- Any additional documents we reasonably request
 
-## Privacy
+| Your KYC obligations |
+|---|
+| You must provide accurate, genuine documents. Submitting false or altered documents is a criminal offence. |
+| Failure to complete or maintain KYC may result in restricted access, account suspension, or termination. |
+| Where we are required by law to report KYC findings to a regulatory authority, we will do so without notifying you. |
 
-Your use of the Services is governed by our [Privacy Policy](./PRIVACY_POLICY.md), which is incorporated into these Terms by reference. By using the Services, you consent to the collection and use of your information as described in the Privacy Policy.
-
----
-
-## Account Suspension and Termination
-
-These Terms shall remain in full force and effect for as long as you access or use the Looprail platform. Looprail reserves the right, at its sole discretion and without prior notice, to deny access, restrict, suspend, or terminate your account where necessary — including, but not limited to, instances involving:
-
-- Violations of these Terms
-- Suspicious or fraudulent activity
-- Failure to complete required identity verification
-- Breaches of applicable laws and regulations
-- Extended periods of inactivity
-
-Upon termination, your right to use the Services ceases immediately. Looprail may retain certain data as required by law or for legitimate business purposes.
+We may at any time request additional documentation, update our verification requirements in response to regulatory changes, or repeat verification.
 
 ---
 
-## Changes to These Terms
+## 7. Services Offered
 
-We reserve the right to modify these Terms at any time. We will notify you of material changes via email or an in-app notification. Continued use of the Services after changes take effect constitutes your acceptance of the updated Terms. It is your responsibility to review these Terms periodically.
+### 7.1 What We Provide
+
+Looprail currently offers the following services:
+
+- **Wallet funding:** Deposit funds into your Looprail wallet via supported payment methods.
+- **Value storage:** Hold funds in your wallet for future use.
+- **Transfers:** Send funds to other Looprail users or to external bank accounts.
+- **Withdrawals:** Withdraw your wallet balance to a registered Nigerian bank account.
+- **Transaction history:** View a full record of your wallet activity.
+
+### 7.2 What We Do Not Provide
+
+- Investment advice or portfolio management
+- Guaranteed returns or financial outcomes
+- Banking, lending, or deposit-taking services (unless separately licensed and stated)
+- Insurance on wallet balances
+
+### 7.3 Service Changes
+
+We may at any time add, modify, suspend, or discontinue any feature or service. Where a change materially affects your use of the platform, we will provide at least 14 days' notice, except where an immediate change is required for legal or security reasons.
 
 ---
 
-## Governing Law
+## 8. Transactions
 
-These Terms and your use of the platform are governed by and construed in accordance with the laws of Nigeria, without regard to its conflict of law principles.
+### 8.1 Transaction Finality
+
+Once a transaction is confirmed and processed, it may be irreversible. Before authorising any transaction, you must carefully verify:
+
+- The recipient's account details (name, account number, or wallet ID)
+- The transaction amount and applicable currency
+- Any fees that will be charged
+
+Looprail is not liable for losses resulting from transactions made with incorrect details. It is your responsibility to ensure all inputs are accurate before confirmation.
+
+### 8.2 Transaction Limits
+
+Your account may be subject to transaction limits based on your KYC verification tier, regulatory requirements, or risk assessment. Applicable limits will be displayed within the App and may be updated from time to time.
+
+### 8.3 Failed & Delayed Transactions
+
+Transactions may fail or be delayed due to system issues, third-party provider failures, network congestion, or regulatory holds. Where a transaction fails and funds have been debited from your wallet, we will investigate and, where appropriate, reverse the transaction within 5 business days. Contact support@looprail.xyz to report a failed transaction.
+
+### 8.4 Suspicious or Flagged Transactions
+
+We actively monitor all transactions for fraud, AML/CFT compliance, and sanctions screening. Where a transaction is flagged, we may:
+
+- Place a temporary hold on the transaction or your account
+- Request additional information or documentation from you
+- Report the transaction to the relevant regulatory authority (e.g., NFIU)
+- Cancel or reverse the transaction where required
+
+We may not always be able to disclose the reason for a flag or hold due to legal restrictions.
 
 ---
 
-## Contact Us
+## 9. Fees & Charges
 
-If you have any questions about these Terms and Conditions, please contact us at:
+By using the Services, you agree to pay all applicable fees. Our current fee schedule is available within the App and at https://looprail.xyz/fees. Fees may include:
+
+| Fee Type | Description |
+|---|---|
+| Processing fee | Charged per transaction for payment processing |
+| Currency conversion | Applied when funds are exchanged between currencies |
+| Network/blockchain fee | Third-party fees for on-chain transactions (where applicable) |
+| Third-party fees | Fees charged by payment processors or infrastructure providers |
+
+All fees will be clearly disclosed to you before you confirm a transaction. We reserve the right to update our fee schedule at any time, with 14 days' notice for material changes.
+
+Fees are non-refundable unless a transaction failure was directly caused by Looprail's error.
+
+---
+
+## 10. Regulatory Compliance — AML & CFT
+
+Looprail is obligated to comply with all applicable Nigerian and international financial regulations, including:
+
+- The Money Laundering (Prevention and Prohibition) Act 2022
+- The Terrorism (Prevention and Prohibition) Act 2022
+- Central Bank of Nigeria (CBN) regulations and circulars
+- Financial Intelligence Unit (NFIU) reporting obligations
+
+As a result, we may without prior notice:
+
+- **Monitor transactions:** All transactions are subject to automated and manual monitoring for suspicious activity.
+- **Freeze or restrict accounts:** Where legally required or where fraud/AML risk is detected.
+- **File reports:** Submit Suspicious Transaction Reports (STRs) or Currency Transaction Reports (CTRs) to the NFIU or other relevant authorities.
+- **Withhold funds:** Retain funds where required by a court order, regulatory directive, or law enforcement request.
+
+Your acceptance of these Terms constitutes your acknowledgement of, and consent to, these compliance obligations. We will not be liable for any loss or inconvenience caused by legally required compliance actions.
+
+---
+
+## 11. Prohibited Conduct
+
+You agree that you will not use the Services for any of the following:
+
+- Money laundering, terrorism financing, or any financial crime
+- Fraud, identity theft, or impersonation
+- Engaging in transactions involving the proceeds of crime
+- Circumventing or attempting to bypass our security, KYC, or AML/CFT systems
+- Creating multiple accounts or fictitious identities
+- Providing false, misleading, or incomplete information
+- Interfering with or disrupting the App or its infrastructure
+- Reverse engineering, decompiling, or modifying any part of the Services
+- Using automated tools (bots, scrapers, etc.) to access the Services without authorisation
+- Using the Services in any jurisdiction where doing so is prohibited by local law
+
+Violation of any of the above may result in immediate account suspension, termination, reporting to law enforcement, and/or legal action. We reserve the right to report any suspected illegal activity to appropriate authorities.
+
+---
+
+## 12. Intellectual Property
+
+All intellectual property rights in the Services — including the app design, code, logos, trademarks, written content, and trade secrets — are owned by or licensed to Looprail. Nothing in these Terms grants you any right, title, or interest in our intellectual property.
+
+You may not, without our prior written consent:
+
+- Copy, reproduce, or duplicate any part of the Services
+- Modify, adapt, or create derivative works
+- Distribute, resell, or sublicense the Services or any of its components
+- Reverse engineer or attempt to extract the source code of the App
+
+You retain ownership of any content you upload to the platform (e.g., identification documents). By submitting such content, you grant us a limited licence to use it solely for the purposes of providing the Services.
+
+---
+
+## 13. Third-Party Services & Integrations
+
+Looprail integrates with third-party providers to deliver core functionality, including payment processing, ledger management, wallet infrastructure, push notifications, and email delivery. A full list of our current providers is available in our Privacy Policy.
+
+You acknowledge that:
+
+- Third-party services are governed by their own terms and privacy policies
+- We are not responsible for the availability, accuracy, or actions of third-party services
+- Outages or failures by third-party providers may affect the availability of our Services
+- Your data may be shared with third-party providers as described in our Privacy Policy
+
+We exercise reasonable care in selecting and monitoring our third-party providers, and all providers are bound by Data Processing Agreements aligned with applicable law.
+
+---
+
+## 14. Service Availability & Maintenance
+
+We aim to keep the Services available at all times, but we cannot guarantee uninterrupted access. The Services may be unavailable or degraded due to:
+
+- Scheduled or emergency maintenance
+- Third-party infrastructure failures
+- Cyberattacks or security incidents
+- Force majeure events (see Section 21)
+
+Where planned maintenance will significantly affect the Services, we will endeavour to provide advance notice within the App. We will not be liable for losses arising from service unavailability outside our reasonable control.
+
+---
+
+## 15. Account Suspension, Closure & Return of Funds
+
+### 15.1 Suspension
+
+We may suspend your account temporarily where we suspect:
+
+- Fraudulent or suspicious activity
+- A violation of these Terms
+- A legal or regulatory requirement to restrict activity
+- Your account may have been compromised
+
+During suspension, you may not be able to access your funds. We will notify you of a suspension where legally permitted to do so and will aim to resolve the matter promptly.
+
+### 15.2 Termination by Looprail
+
+We may permanently close your account where:
+
+- You have materially violated these Terms
+- We are required to do so by law or a court order
+- You fail to complete or maintain required KYC verification
+- Continued maintenance of your account would expose Looprail to unacceptable legal, regulatory, or reputational risk
+
+### 15.3 Termination by You
+
+You may close your account at any time by contacting support@looprail.xyz or using the account deletion feature within the App.
+
+### 15.4 Return of Funds on Closure
+
+| What happens to your balance when your account is closed? |
+|---|
+| If your account is closed — whether by you or by us — we will return any available balance to your verified bank account within 10 business days, after deducting any outstanding fees. |
+| If we cannot complete a return (e.g., no verified bank on file), we will attempt to contact you to arrange a suitable method. |
+| Where a hold applies due to a regulatory order, funds will be returned upon resolution of the relevant matter. |
+| We will not return funds that are subject to a legal freeze, court order, or AML/CFT investigation. |
+
+---
+
+## 16. Disclaimer of Warranties
+
+The Services are provided "as is" and "as available" without warranties of any kind, whether express, implied, or statutory. To the fullest extent permitted by law, Looprail expressly disclaims all warranties, including:
+
+- Warranties of merchantability, fitness for a particular purpose, or non-infringement
+- Warranties regarding the accuracy, reliability, completeness, or timeliness of any content or data within the Services
+- Warranties that the Services will be uninterrupted, secure, or error-free
+
+Nothing in this clause limits any statutory rights you may have under applicable Nigerian consumer protection law.
+
+---
+
+## 17. Limitation of Liability
+
+To the fullest extent permitted by applicable law, Looprail, its directors, officers, employees, agents, and affiliates shall not be liable for:
+
+- Indirect, incidental, special, consequential, or punitive damages
+- Loss of profits, revenue, or business opportunity
+- Loss of data or goodwill
+- Losses arising from your reliance on the Services for any particular purpose
+
+**Important exceptions** — we do not limit liability for:
+
+- Losses caused directly by our fraud or wilful misconduct
+- Death or personal injury caused by our negligence
+- Any liability that cannot be excluded or limited under applicable Nigerian law
+
+**Specific note on transaction losses:** Looprail will not be liable for transaction losses resulting from incorrect recipient details you provided, your failure to secure your account credentials, or actions taken in compliance with applicable law (e.g., account freezes required by a regulator).
+
+Where we are found liable despite the above, our total liability to you in respect of any single event or series of related events shall not exceed the greater of: (a) the value of the transaction(s) directly giving rise to the claim, or (b) ₦50,000 (Fifty Thousand Naira).
+
+---
+
+## 18. Indemnification
+
+You agree to indemnify, defend, and hold harmless Looprail and its affiliates, officers, directors, employees, and agents from any claims, liabilities, damages, losses, costs, and expenses (including reasonable legal fees) arising from:
+
+- Your use of the Services
+- Your violation of these Terms
+- Your violation of any applicable law or third-party rights
+- Any false or misleading information you provided
+
+This obligation survives the termination of your account or these Terms.
+
+---
+
+## 19. Disputes & Complaint Resolution
+
+### 19.1 Contact Us First
+
+If you have a dispute, complaint, or concern, please contact us first. Most issues can be resolved quickly and informally. You can reach us at:
+
+- **Email:** support@looprail.xyz
+- **Response time:** We aim to acknowledge all complaints within 2 business days and resolve them within 5 business days.
+
+### 19.2 Formal Dispute Process
+
+If informal resolution is unsuccessful, disputes shall be subject to the following process:
+
+- **Step 1 — Written Notice:** You must send a formal written complaint to legal@looprail.xyz describing the nature of the dispute, the resolution you seek, and supporting evidence. We will respond within 10 business days.
+- **Step 2 — Mediation:** If the matter remains unresolved, either party may refer the dispute to a mutually agreed mediator. Mediation costs shall be shared equally unless the mediator directs otherwise.
+- **Step 3 — Litigation:** If mediation fails, either party may pursue resolution through the courts of the Federal Republic of Nigeria, in accordance with Section 20 (Governing Law).
+
+### 19.3 Regulatory Complaints
+
+If you believe Looprail has violated applicable financial regulations, you may also report the matter to the relevant Nigerian regulatory authority, including the CBN Consumer Protection Department or the Federal Competition and Consumer Protection Commission (FCCPC).
+
+---
+
+## 20. Governing Law & Jurisdiction
+
+These Terms are governed by and shall be construed in accordance with the laws of the Federal Republic of Nigeria, including but not limited to:
+
+- The Nigeria Data Protection Act 2023 (NDPA)
+- The Money Laundering (Prevention and Prohibition) Act 2022
+- The Federal Competition and Consumer Protection Act 2018
+- The CBN Act and all applicable CBN regulations
+
+Any legal proceedings arising out of or in connection with these Terms shall be subject to the exclusive jurisdiction of the courts of the Federal Republic of Nigeria, unless otherwise required by applicable law.
+
+---
+
+## 21. Force Majeure
+
+Looprail shall not be held liable for any failure or delay in performing our obligations under these Terms where such failure or delay results from circumstances beyond our reasonable control, including but not limited to:
+
+- Acts of God, natural disasters, or pandemics
+- Government orders, regulatory actions, or changes in law
+- Cyberattacks, hacking, or widespread internet outages
+- Third-party service or infrastructure failures
+- Industrial disputes or strikes
+
+In such circumstances, we will notify you as soon as reasonably practicable and will take all reasonable steps to resume normal service.
+
+---
+
+## 22. General Provisions
+
+### 22.1 Entire Agreement
+
+These Terms, together with the Privacy Policy and any other policies or notices published within the App, constitute the entire agreement between you and Looprail and supersede all prior agreements or understandings relating to the Services.
+
+### 22.2 Severability
+
+If any provision of these Terms is found to be invalid, unlawful, or unenforceable by a court of competent jurisdiction, that provision shall be modified to the minimum extent necessary to make it enforceable, or severed if modification is not possible. The remaining provisions shall continue in full force and effect.
+
+### 22.3 No Waiver
+
+Our failure to enforce any right or provision under these Terms shall not constitute a waiver of that right or provision. Any waiver must be made in writing and signed by an authorised representative of Looprail to be effective.
+
+### 22.4 Assignment
+
+You may not assign or transfer your rights or obligations under these Terms without our prior written consent. We may assign these Terms to a successor entity in the event of a merger, acquisition, or sale of substantially all of our assets, with notice to you.
+
+### 22.5 Notices
+
+All formal notices from Looprail to you will be delivered via the email address or in-app notification linked to your account. Notices are deemed received: (a) immediately when delivered in-app, or (b) within 24 hours of being sent to your registered email address. Notices from you to us must be sent to legal@looprail.xyz.
+
+---
+
+## 23. Changes to These Terms
+
+We may update these Terms from time to time. When we do:
+
+- We will post the updated Terms on our website and within the App
+- For material changes: we will notify you via email and/or in-app notification at least 30 days before the changes take effect
+- For minor changes (e.g., corrections, clarifications): we will update the "Last Updated" date and post the revised Terms
+- The updated Terms will carry a new version number and effective date
+
+If you do not agree to the updated Terms, you must stop using the Services before the effective date and may request account closure. Your continued use of the Services after the effective date constitutes your acceptance of the updated Terms.
+
+---
+
+## 24. Contact Us
+
+For general queries, support, or complaints:
+
+| Contact Type | Details |
+|---|---|
+| General support | support@looprail.xyz |
+| Security incidents | security@looprail.xyz |
+| Legal / disputes | legal@looprail.xyz |
+| Data / privacy requests | privacy@looprail.xyz |
+| Website | https://looprail.xyz |
+| Response time | 2 business days (acknowledgement) / 5 business days (resolution) |
 
 **Looprail**
-Email: legal@looprail.xyz
+Email: looprail@looprail.xyz
 Website: https://looprail.xyz
+
+---
+
+*These Terms & Conditions were last updated on April 27, 2026 (Version 2.0).*
