@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
-import { Fustat, DM_Sans } from "next/font/google";
+import { Fustat, DM_Sans, Instrument_Sans } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import Script from "next/script";
 
 const fustat = Fustat({
   variable: "--font-fustat",
@@ -14,6 +13,12 @@ const dm_sans = DM_Sans({
   variable: "--font-dm-sans",
   subsets: ["latin"],
   weight: ["500", "600"],
+});
+
+const instrumentSans = Instrument_Sans({
+  variable: "--font-instrument-sans",
+  subsets: ["latin"],
+  weight: "500",
 });
 
 export const metadata: Metadata = {
@@ -43,41 +48,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${fustat.variable} ${dm_sans.variable} antialiased container mx-auto font-fustat overflow-x-hidden`}
+        className={`${fustat.variable} ${dm_sans.variable} ${instrumentSans.variable} antialiased font-fustat overflow-x-hidden`}
       >
         <Header />
         <div className="overflow-hidden">
         {children}
         </div>
         <Footer />
-        <Script
-          src="https://unpkg.com/aos@next/dist/aos.js"
-          strategy="beforeInteractive"
-        />
-        <Script id="aos-init" strategy="afterInteractive">
-          {`AOS.init({
-            duration: 800,
-            easing: 'ease-out-cubic',
-            once: false,
-            offset: 100,
-            delay: 0,
-            anchorPlacement: 'top-bottom'
-          });
-
-          // Refresh AOS when the page loads
-          window.addEventListener('load', function() {
-            AOS.refresh();
-          });
-
-          // Refresh AOS on scroll for better responsiveness
-          let timeout;
-          window.addEventListener('scroll', function() {
-            clearTimeout(timeout);
-            timeout = setTimeout(function() {
-              AOS.refresh();
-            }, 100);
-          });`}
-        </Script>
       </body>
     </html>
   );

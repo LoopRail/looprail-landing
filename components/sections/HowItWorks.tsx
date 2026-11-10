@@ -1,54 +1,114 @@
+'use client'
+
+import { motion, useReducedMotion } from 'framer-motion'
 import Image from 'next/image'
-import React from 'react'
+import type { ReactNode } from 'react'
+import { easeOut } from '../motion/easings'
+
+const viewport = { once: true, margin: '0px 0px -40px 0px' } as const
+
+function MaskLine({ children, delay = 0 }: { children: ReactNode; delay?: number }) {
+  const reduce = useReducedMotion()
+
+  if (reduce) {
+    return (
+      <motion.span
+        className="block"
+        initial={{ opacity: 0 }}
+        whileInView={{ opacity: 1 }}
+        viewport={viewport}
+        transition={{ duration: 0.2, ease: easeOut }}
+      >
+        {children}
+      </motion.span>
+    )
+  }
+
+  return (
+    <span className="block overflow-hidden pb-[0.12em] -mb-[0.12em]">
+      <motion.span
+        className="block"
+        initial={{ transform: 'translateY(110%)' }}
+        whileInView={{ transform: 'translateY(0%)' }}
+        viewport={viewport}
+        transition={{ duration: 0.85, delay, ease: easeOut }}
+      >
+        {children}
+      </motion.span>
+    </span>
+  )
+}
+
+function Rise({
+  children,
+  className,
+  delay = 0,
+  duration = 0.55,
+}: {
+  children: ReactNode
+  className?: string
+  delay?: number
+  duration?: number
+}) {
+  const reduce = useReducedMotion()
+
+  return (
+    <motion.div
+      className={className}
+      initial={reduce ? { opacity: 0 } : { opacity: 0, transform: 'translateY(12px)' }}
+      whileInView={{ opacity: 1, transform: reduce ? 'none' : 'translateY(0px)' }}
+      viewport={viewport}
+      transition={{ duration: reduce ? 0.2 : duration, delay: reduce ? 0 : delay, ease: easeOut }}
+    >
+      {children}
+    </motion.div>
+  )
+}
 
 const HowItWorks = () => {
   return (
-    <section className='py-16 px-3 lg:px-0'>
-      {/* Heading  */}
-      <h1 className='font-dm-sans font-bold text-[34px] lg:text-[56px] my-8 ' data-aos="fade-up" data-aos-delay="100">How <span className="text-[#5D26FF]">Looprail</span> Works</h1>
+    <section id="how-it-works" className="mx-auto w-full max-w-[1120px] px-5 py-12 sm:px-8 lg:px-10">
+      <h2 className="font-fustat text-[clamp(1.75rem,3.2vw,40px)] font-bold leading-[1.25] tracking-[-0.06em] lg:text-[40px] lg:leading-[50px]">
+        <MaskLine>What can you do with <span className="text-[#5D26FF]">Looprail</span>?</MaskLine>
+      </h2>
 
-      {/* Bento grid  */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 w-full gap-6  px-3 lg:px-0">
-        <div className="lg:col-span-5 w-full bg-[#F7F7F7] px-6 pt-6 rounded-2xl" data-aos="fade-right" data-aos-delay="200">
-          <h2 className='font-dm-sans font-bold text-[32px] mt-2'>Send</h2>
-          <p className="font-fustat text-gray-500 mt-2 w-[80%]">
-            Easily send stablecoins directly to friends, family, or merchants in Africa — no banks, no hidden fees, and no waiting days for settlement.
-          </p>
-          <Image src={'/send.png'}
-            alt='send money internationally with looprail'
-            width={400}
-            height={100}
-            className='mt-14 mx-auto'
+      <div className="mt-6 grid items-stretch gap-4 md:grid-cols-2">
+        <Rise delay={0.07} className="min-w-0 h-full">
+          <div className="flex h-full flex-col rounded-2xl bg-[#F7F7F7] px-6 pt-8 pb-0 sm:px-8 sm:pt-10 lg:px-10 lg:pt-12">
+            <h3 className="font-fustat text-[clamp(1.625rem,3.2vw,34px)] font-bold leading-[1.083] tracking-[-0.06em] lg:text-[34px] lg:leading-[38px]">
+              <MaskLine delay={0.12}>Send money across</MaskLine>
+              <MaskLine delay={0.19}>Borders</MaskLine>
+            </h3>
+            <Rise delay={0.26}>
+              <p className="mt-3 font-fustat text-[clamp(1rem,1.6vw,18px)] font-normal leading-[1.35] tracking-[-0.03em] lg:text-[18px] lg:leading-[26px]">
+                Send money to family and friends back home across African countries. Move money easily with no hidden charges and competitive exchange rates.
+              </p>
+            </Rise>
+            <Rise delay={0.32} duration={0.6} className="mt-auto">
+              <Image
+                src="/send.png"
+                alt="send money internationally with looprail"
+                width={400}
+                height={100}
+                className="mx-auto w-[88%] max-w-[320px] pt-5 lg:pt-6"
+              />
+            </Rise>
+          </div>
+        </Rise>
+
+        <Rise
+          delay={0.1}
+          duration={0.7}
+          className="relative aspect-[4/3] max-h-[420px] overflow-hidden rounded-2xl md:aspect-auto md:max-h-none md:h-full md:min-h-full"
+        >
+          <Image
+            src="/do-with-looprail.png"
+            alt="A woman using Looprail on her phone"
+            fill
+            sizes="(min-width: 768px) 520px, 100vw"
+            className="origin-center scale-[1.012] object-cover object-[center_20%]"
           />
-        </div>
-        <div className="lg:col-span-7 gap-5 items-start justify-start ">
-          <div className="row-span-6 flex flex-col w-auto bg-[#5D26FF] rounded-2xl text-white overflow-hidden font-fustat h-[57%] relative p-6" data-aos="fade-left" data-aos-delay="300">
-            <Image
-              src={'/overlay.png'} alt='overlap image' width={400} height={100}
-              className='absolute top-0 bottom-0 right-0 left-0 w-full opacity-30 '
-            />
-            <h2 className='font-dm-sans font-bold text-[32px] mt-2'>Accept</h2>
-            <p className="font-fustat  mt-2 w-[80%]">
-              Whether you’re a merchant, freelancer, or hotel, Looprail lets you receive payments from anywhere in the world in stablecoins or local currency.
-            </p>
-            <Image src={'/stack.png'} alt='accept payments with looprail' width={500} height={100}
-              className='mx-auto z-3 mt-8'
-            />
-          </div>
-          <div className="row-span-4 w-full mt-6 bg-[#F7F7F7] px-6 pt-6 rounded-2xl overflow-hidden relative lg:h-[40%] h-[65%]" data-aos="fade-left" data-aos-delay="400">
-            <h2 className='font-dm-sans font-bold text-[32px] mt-2'>Spend</h2>
-            <p className="font-fustat text-gray-500 mt-2  w-[60%] mb-24">
-              Use your Looprail wallet or card to pay for what matters; hotels, groceries, transport, and more, all directly from your
-              stablecoin balance.
-            </p>
-            <Image src={'/cards.png'}
-              alt='spend money with looprail card'
-              width={300}
-              height={100}
-              className='absolute bottom-0 right-0  '
-            />
-          </div>
-        </div>
+        </Rise>
       </div>
     </section>
   )

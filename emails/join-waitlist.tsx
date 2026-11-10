@@ -5,8 +5,8 @@ import {
   Section,
   Text,
   Heading,
-  Tailwind,
 } from "@react-email/components";
+import { Tailwind } from "@react-email/tailwind";
 
 interface JoinWaitlistEmailProps {
   firstName?: string;

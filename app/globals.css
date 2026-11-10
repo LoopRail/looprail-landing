@@ -1,10 +1,11 @@
-@import url('https://unpkg.com/aos@next/dist/aos.css');
 @import "tailwindcss";
 
 :root {
   --background: #ffffff;
   --foreground: #171717;
   --primary: #5D26FF;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
 }
 
 @theme inline {
@@ -12,6 +13,7 @@
   --color-foreground: var(--foreground);
   --font-fustat: var(--font-fustat);
   --font-dm-sans: var(--font-dm-sans);
+  --font-instrument: var(--font-instrument-sans);
   /* --font-mono: var(--font-geist-mono); */
 }
 
