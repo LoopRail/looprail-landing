@@ -66,7 +66,7 @@ You are solely responsible for:
 - **Keeping credentials confidential:** Do not share your password, PIN, or OTP with anyone — including anyone claiming to be a Looprail employee.
 - **Securing your device:** Ensure that your phone or device is adequately secured, especially where biometric authentication is enabled.
 - **Authorising all activity:** All activity carried out under your account credentials is assumed to be authorised by you unless you notify us otherwise.
-- **Reporting compromise promptly:** If you believe your account has been accessed without your authorisation, contact us immediately at security@looprail.xyz.
+- **Reporting compromise promptly:** If you believe your account has been accessed without your authorisation, contact us immediately at security@looprail.co.
 
 ### 4.3 Our Security Measures
 
@@ -150,7 +150,7 @@ Your account may be subject to transaction limits based on your KYC verification
 
 ### 8.3 Failed & Delayed Transactions
 
-Transactions may fail or be delayed due to system issues, third-party provider failures, network congestion, or regulatory holds. Where a transaction fails and funds have been debited from your wallet, we will investigate and, where appropriate, reverse the transaction within 5 business days. Contact support@looprail.xyz to report a failed transaction.
+Transactions may fail or be delayed due to system issues, third-party provider failures, network congestion, or regulatory holds. Where a transaction fails and funds have been debited from your wallet, we will investigate and, where appropriate, reverse the transaction within 5 business days. Contact support@looprail.co to report a failed transaction.
 
 ### 8.4 Suspicious or Flagged Transactions
 
@@ -167,7 +167,7 @@ We may not always be able to disclose the reason for a flag or hold due to legal
 
 ## 9. Fees & Charges
 
-By using the Services, you agree to pay all applicable fees. Our current fee schedule is available within the App and at https://looprail.xyz/fees. Fees may include:
+By using the Services, you agree to pay all applicable fees. Our current fee schedule is available within the App and at https://looprail.co/fees. Fees may include:
 
 | Fee Type | Description |
 |---|---|
@@ -288,7 +288,7 @@ We may permanently close your account where:
 
 ### 15.3 Termination by You
 
-You may close your account at any time by contacting support@looprail.xyz or using the account deletion feature within the App.
+You may close your account at any time by contacting support@looprail.co or using the account deletion feature within the App.
 
 ### 15.4 Return of Funds on Closure
 
@@ -353,14 +353,14 @@ This obligation survives the termination of your account or these Terms.
 
 If you have a dispute, complaint, or concern, please contact us first. Most issues can be resolved quickly and informally. You can reach us at:
 
-- **Email:** support@looprail.xyz
+- **Email:** support@looprail.co
 - **Response time:** We aim to acknowledge all complaints within 2 business days and resolve them within 5 business days.
 
 ### 19.2 Formal Dispute Process
 
 If informal resolution is unsuccessful, disputes shall be subject to the following process:
 
-- **Step 1 — Written Notice:** You must send a formal written complaint to legal@looprail.xyz describing the nature of the dispute, the resolution you seek, and supporting evidence. We will respond within 10 business days.
+- **Step 1 — Written Notice:** You must send a formal written complaint to legal@looprail.co describing the nature of the dispute, the resolution you seek, and supporting evidence. We will respond within 10 business days.
 - **Step 2 — Mediation:** If the matter remains unresolved, either party may refer the dispute to a mutually agreed mediator. Mediation costs shall be shared equally unless the mediator directs otherwise.
 - **Step 3 — Litigation:** If mediation fails, either party may pursue resolution through the courts of the Federal Republic of Nigeria, in accordance with Section 20 (Governing Law).
 
@@ -417,7 +417,7 @@ You may not assign or transfer your rights or obligations under these Terms with
 
 ### 22.5 Notices
 
-All formal notices from Looprail to you will be delivered via the email address or in-app notification linked to your account. Notices are deemed received: (a) immediately when delivered in-app, or (b) within 24 hours of being sent to your registered email address. Notices from you to us must be sent to legal@looprail.xyz.
+All formal notices from Looprail to you will be delivered via the email address or in-app notification linked to your account. Notices are deemed received: (a) immediately when delivered in-app, or (b) within 24 hours of being sent to your registered email address. Notices from you to us must be sent to legal@looprail.co.
 
 ---
 
@@ -440,16 +440,16 @@ For general queries, support, or complaints:
 
 | Contact Type | Details |
 |---|---|
-| General support | support@looprail.xyz |
-| Security incidents | security@looprail.xyz |
-| Legal / disputes | legal@looprail.xyz |
-| Data / privacy requests | privacy@looprail.xyz |
-| Website | https://looprail.xyz |
+| General support | support@looprail.co |
+| Security incidents | security@looprail.co |
+| Legal / disputes | legal@looprail.co |
+| Data / privacy requests | privacy@looprail.co |
+| Website | https://looprail.co |
 | Response time | 2 business days (acknowledgement) / 5 business days (resolution) |
 
 **Looprail**
-Email: looprail@looprail.xyz
-Website: https://looprail.xyz
+Email: looprail@looprail.co
+Website: https://looprail.co
 
 ---
 

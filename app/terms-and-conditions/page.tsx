@@ -131,7 +131,7 @@ export default function TermsAndConditionsPage() {
             <li><strong>Keeping credentials confidential:</strong> Do not share your password, PIN, or OTP with anyone &mdash; including anyone claiming to be a Looprail employee.</li>
             <li><strong>Securing your device:</strong> Ensure that your phone or device is adequately secured, especially where biometric authentication is enabled.</li>
             <li><strong>Authorising all activity:</strong> All activity carried out under your account credentials is assumed to be authorised by you unless you notify us otherwise.</li>
-            <li><strong>Reporting compromise promptly:</strong> If you believe your account has been accessed without your authorisation, contact us immediately at <a href="mailto:security@looprail.xyz" className="text-[#5D26FF] hover:underline">security@looprail.xyz</a>.</li>
+            <li><strong>Reporting compromise promptly:</strong> If you believe your account has been accessed without your authorisation, contact us immediately at <a href="mailto:security@looprail.co" className="text-[#5D26FF] hover:underline">security@looprail.co</a>.</li>
           </ul>
         </SubSection>
         <SubSection title="4.3 Our Security Measures">
@@ -259,7 +259,7 @@ export default function TermsAndConditionsPage() {
             Transactions may fail or be delayed due to system issues, third-party provider failures, network
             congestion, or regulatory holds. Where a transaction fails and funds have been debited from your wallet,
             we will investigate and, where appropriate, reverse the transaction within 5 business days. Contact{" "}
-            <a href="mailto:support@looprail.xyz" className="text-[#5D26FF] hover:underline">support@looprail.xyz</a>{" "}
+            <a href="mailto:support@looprail.co" className="text-[#5D26FF] hover:underline">support@looprail.co</a>{" "}
             to report a failed transaction.
           </p>
         </SubSection>
@@ -285,7 +285,7 @@ export default function TermsAndConditionsPage() {
       <Section title="9. Fees & Charges">
         <p className="text-gray-700 leading-relaxed mb-4">
           By using the Services, you agree to pay all applicable fees. Our current fee schedule is available within
-          the App and at https://looprail.xyz/fees. Fees may include:
+          the App and at https://looprail.co/fees. Fees may include:
         </p>
         <div className="overflow-x-auto mb-4">
           <table className="min-w-full border-collapse border border-gray-300 text-gray-700 text-sm">
@@ -461,7 +461,7 @@ export default function TermsAndConditionsPage() {
         <SubSection title="15.3 Termination by You">
           <p className="text-gray-700 leading-relaxed">
             You may close your account at any time by contacting{" "}
-            <a href="mailto:support@looprail.xyz" className="text-[#5D26FF] hover:underline">support@looprail.xyz</a>{" "}
+            <a href="mailto:support@looprail.co" className="text-[#5D26FF] hover:underline">support@looprail.co</a>{" "}
             or using the account deletion feature within the App.
           </p>
         </SubSection>
@@ -558,7 +558,7 @@ export default function TermsAndConditionsPage() {
             quickly and informally.
           </p>
           <ul className="list-disc list-inside text-gray-700 space-y-1">
-            <li><strong>Email:</strong> <a href="mailto:support@looprail.xyz" className="text-[#5D26FF] hover:underline">support@looprail.xyz</a></li>
+            <li><strong>Email:</strong> <a href="mailto:support@looprail.co" className="text-[#5D26FF] hover:underline">support@looprail.co</a></li>
             <li><strong>Response time:</strong> We aim to acknowledge all complaints within 2 business days and resolve them within 5 business days.</li>
           </ul>
         </SubSection>
@@ -567,7 +567,7 @@ export default function TermsAndConditionsPage() {
             If informal resolution is unsuccessful, disputes shall be subject to the following process:
           </p>
           <ul className="list-disc list-inside text-gray-700 space-y-1">
-            <li><strong>Step 1 &mdash; Written Notice:</strong> You must send a formal written complaint to <a href="mailto:legal@looprail.xyz" className="text-[#5D26FF] hover:underline">legal@looprail.xyz</a> describing the nature of the dispute, the resolution you seek, and supporting evidence. We will respond within 10 business days.</li>
+            <li><strong>Step 1 &mdash; Written Notice:</strong> You must send a formal written complaint to <a href="mailto:legal@looprail.co" className="text-[#5D26FF] hover:underline">legal@looprail.co</a> describing the nature of the dispute, the resolution you seek, and supporting evidence. We will respond within 10 business days.</li>
             <li><strong>Step 2 &mdash; Mediation:</strong> If the matter remains unresolved, either party may refer the dispute to a mutually agreed mediator. Mediation costs shall be shared equally unless the mediator directs otherwise.</li>
             <li><strong>Step 3 &mdash; Litigation:</strong> If mediation fails, either party may pursue resolution through the courts of the Federal Republic of Nigeria, in accordance with Section 20 (Governing Law).</li>
           </ul>
@@ -658,7 +658,7 @@ export default function TermsAndConditionsPage() {
             All formal notices from Looprail to you will be delivered via the email address or in-app notification
             linked to your account. Notices are deemed received: (a) immediately when delivered in-app, or (b) within
             24 hours of being sent to your registered email address. Notices from you to us must be sent to{" "}
-            <a href="mailto:legal@looprail.xyz" className="text-[#5D26FF] hover:underline">legal@looprail.xyz</a>.
+            <a href="mailto:legal@looprail.co" className="text-[#5D26FF] hover:underline">legal@looprail.co</a>.
           </p>
         </SubSection>
       </Section>
@@ -695,19 +695,19 @@ export default function TermsAndConditionsPage() {
               </tr>
             </thead>
             <tbody>
-              <tr><td className="border border-gray-300 px-4 py-2">General support</td><td className="border border-gray-300 px-4 py-2"><a href="mailto:support@looprail.xyz" className="text-[#5D26FF] hover:underline">support@looprail.xyz</a></td></tr>
-              <tr><td className="border border-gray-300 px-4 py-2">Security incidents</td><td className="border border-gray-300 px-4 py-2"><a href="mailto:security@looprail.xyz" className="text-[#5D26FF] hover:underline">security@looprail.xyz</a></td></tr>
-              <tr><td className="border border-gray-300 px-4 py-2">Legal / disputes</td><td className="border border-gray-300 px-4 py-2"><a href="mailto:legal@looprail.xyz" className="text-[#5D26FF] hover:underline">legal@looprail.xyz</a></td></tr>
-              <tr><td className="border border-gray-300 px-4 py-2">Data / privacy requests</td><td className="border border-gray-300 px-4 py-2"><a href="mailto:privacy@looprail.xyz" className="text-[#5D26FF] hover:underline">privacy@looprail.xyz</a></td></tr>
-              <tr><td className="border border-gray-300 px-4 py-2">Website</td><td className="border border-gray-300 px-4 py-2"><a href="https://looprail.xyz" target="_blank" rel="noopener noreferrer" className="text-[#5D26FF] hover:underline">https://looprail.xyz</a></td></tr>
+              <tr><td className="border border-gray-300 px-4 py-2">General support</td><td className="border border-gray-300 px-4 py-2"><a href="mailto:support@looprail.co" className="text-[#5D26FF] hover:underline">support@looprail.co</a></td></tr>
+              <tr><td className="border border-gray-300 px-4 py-2">Security incidents</td><td className="border border-gray-300 px-4 py-2"><a href="mailto:security@looprail.co" className="text-[#5D26FF] hover:underline">security@looprail.co</a></td></tr>
+              <tr><td className="border border-gray-300 px-4 py-2">Legal / disputes</td><td className="border border-gray-300 px-4 py-2"><a href="mailto:legal@looprail.co" className="text-[#5D26FF] hover:underline">legal@looprail.co</a></td></tr>
+              <tr><td className="border border-gray-300 px-4 py-2">Data / privacy requests</td><td className="border border-gray-300 px-4 py-2"><a href="mailto:privacy@looprail.co" className="text-[#5D26FF] hover:underline">privacy@looprail.co</a></td></tr>
+              <tr><td className="border border-gray-300 px-4 py-2">Website</td><td className="border border-gray-300 px-4 py-2"><a href="https://looprail.co" target="_blank" rel="noopener noreferrer" className="text-[#5D26FF] hover:underline">https://looprail.co</a></td></tr>
               <tr><td className="border border-gray-300 px-4 py-2">Response time</td><td className="border border-gray-300 px-4 py-2">2 business days (acknowledgement) / 5 business days (resolution)</td></tr>
             </tbody>
           </table>
         </div>
         <div className="text-gray-700">
           <p><strong>Looprail</strong></p>
-          <p>Email: <a href="mailto:looprail@looprail.xyz" className="text-[#5D26FF] hover:underline">looprail@looprail.xyz</a></p>
-          <p>Website: <a href="https://looprail.xyz" target="_blank" rel="noopener noreferrer" className="text-[#5D26FF] hover:underline">https://looprail.xyz</a></p>
+          <p>Email: <a href="mailto:looprail@looprail.co" className="text-[#5D26FF] hover:underline">looprail@looprail.co</a></p>
+          <p>Website: <a href="https://looprail.co" target="_blank" rel="noopener noreferrer" className="text-[#5D26FF] hover:underline">https://looprail.co</a></p>
         </div>
         <p className="text-gray-500 text-sm mt-6 italic">
           These Terms &amp; Conditions were last updated on April 27, 2026 (Version 2.0).

@@ -53,7 +53,7 @@ export default function PrivacyPolicyPage() {
         <p>
           We do NOT access your SMS messages, call logs, contacts, camera, photos, or media files.
           You may withdraw your consent or request deletion of your data at any time by contacting{" "}
-          <a href="mailto:privacy@looprail.xyz" className="text-[#5D26FF] hover:underline">privacy@looprail.xyz</a>.
+          <a href="mailto:privacy@looprail.co" className="text-[#5D26FF] hover:underline">privacy@looprail.co</a>.
         </p>
       </Callout>
 
@@ -84,9 +84,9 @@ export default function PrivacyPolicyPage() {
       <Section title="2. Data Controller & Contact Information">
         <div className="text-gray-700 leading-relaxed">
           <p><strong>Data Controller:</strong> Looprail</p>
-          <p><strong>Email:</strong> <a href="mailto:privacy@looprail.xyz" className="text-[#5D26FF] hover:underline">privacy@looprail.xyz</a></p>
-          <p><strong>Website:</strong> <a href="https://looprail.xyz" target="_blank" rel="noopener noreferrer" className="text-[#5D26FF] hover:underline">https://looprail.xyz</a></p>
-          <p><strong>Data Protection Contact:</strong> <a href="mailto:dpo@looprail.xyz" className="text-[#5D26FF] hover:underline">dpo@looprail.xyz</a></p>
+          <p><strong>Email:</strong> <a href="mailto:privacy@looprail.co" className="text-[#5D26FF] hover:underline">privacy@looprail.co</a></p>
+          <p><strong>Website:</strong> <a href="https://looprail.co" target="_blank" rel="noopener noreferrer" className="text-[#5D26FF] hover:underline">https://looprail.co</a></p>
+          <p><strong>Data Protection Contact:</strong> <a href="mailto:dpo@looprail.co" className="text-[#5D26FF] hover:underline">dpo@looprail.co</a></p>
         </div>
         <p className="text-gray-700 leading-relaxed mt-4">
           If you have any questions about this Privacy Policy or wish to exercise your rights, please contact our Data
@@ -358,7 +358,7 @@ export default function PrivacyPolicyPage() {
         </ul>
         <p className="text-gray-700 leading-relaxed mb-4">
           To exercise any of these rights, please contact us at{" "}
-          <a href="mailto:privacy@looprail.xyz" className="text-[#5D26FF] hover:underline">privacy@looprail.xyz</a>.
+          <a href="mailto:privacy@looprail.co" className="text-[#5D26FF] hover:underline">privacy@looprail.co</a>.
           We will respond within 30 days. We may need to verify your identity before processing your request.
         </p>
         <p className="text-gray-700 leading-relaxed">
@@ -389,7 +389,7 @@ export default function PrivacyPolicyPage() {
         </ul>
         <p className="text-gray-700 leading-relaxed">
           To exercise these rights, contact us at{" "}
-          <a href="mailto:privacy@looprail.xyz" className="text-[#5D26FF] hover:underline">privacy@looprail.xyz</a>.
+          <a href="mailto:privacy@looprail.co" className="text-[#5D26FF] hover:underline">privacy@looprail.co</a>.
         </p>
       </Section>
 
@@ -419,7 +419,7 @@ export default function PrivacyPolicyPage() {
           If we become aware that we have inadvertently collected personal data from a person under 18, we will delete
           such data as soon as reasonably practicable. If you believe a minor has provided us with personal data,
           please contact us immediately at{" "}
-          <a href="mailto:privacy@looprail.xyz" className="text-[#5D26FF] hover:underline">privacy@looprail.xyz</a>.
+          <a href="mailto:privacy@looprail.co" className="text-[#5D26FF] hover:underline">privacy@looprail.co</a>.
         </p>
       </Section>
 
@@ -439,7 +439,7 @@ export default function PrivacyPolicyPage() {
         <p className="text-gray-700 leading-relaxed">
           Looprail does not sell or share your personal data with third parties for cross-context behavioural
           advertising or commercial purposes. To exercise your California rights, contact us at{" "}
-          <a href="mailto:privacy@looprail.xyz" className="text-[#5D26FF] hover:underline">privacy@looprail.xyz</a>.
+          <a href="mailto:privacy@looprail.co" className="text-[#5D26FF] hover:underline">privacy@looprail.co</a>.
         </p>
       </Section>
 
@@ -487,9 +487,9 @@ export default function PrivacyPolicyPage() {
         </p>
         <div className="text-gray-700">
           <p><strong>Looprail Data Protection Team</strong></p>
-          <p>Email: <a href="mailto:privacy@looprail.xyz" className="text-[#5D26FF] hover:underline">privacy@looprail.xyz</a></p>
-          <p>DPO Email: <a href="mailto:dpo@looprail.xyz" className="text-[#5D26FF] hover:underline">dpo@looprail.xyz</a></p>
-          <p>Website: <a href="https://looprail.xyz" target="_blank" rel="noopener noreferrer" className="text-[#5D26FF] hover:underline">https://looprail.xyz</a></p>
+          <p>Email: <a href="mailto:privacy@looprail.co" className="text-[#5D26FF] hover:underline">privacy@looprail.co</a></p>
+          <p>DPO Email: <a href="mailto:dpo@looprail.co" className="text-[#5D26FF] hover:underline">dpo@looprail.co</a></p>
+          <p>Website: <a href="https://looprail.co" target="_blank" rel="noopener noreferrer" className="text-[#5D26FF] hover:underline">https://looprail.co</a></p>
           <p>Response Time: Within 30 days of receipt of your request</p>
         </div>
         <p className="text-gray-500 text-sm mt-6 italic">

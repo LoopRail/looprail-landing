@@ -134,7 +134,7 @@ export async function POST(req: NextRequest) {
 
     // Send welcome email
     const { data, error: resendError } = await resend.emails.send({
-      from: "Looprail <noreply@looprail.xyz>",
+      from: "Looprail <noreply@looprail.co>",
       to: email,
       subject: "Stop Losing 7.9% of Your Money. You’re Next.",
       react: JoinWaitlistEmail({ firstName }),

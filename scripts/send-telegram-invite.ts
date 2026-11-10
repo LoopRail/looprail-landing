@@ -45,7 +45,7 @@ program
       if (testEmail) {
         // Send a single test email
         const { data, error: resendError } = await resend.emails.send({
-          from: "Looprail <noreply@looprail.xyz>",
+          from: "Looprail <noreply@looprail.co>",
           to: [testEmail],
           subject: "Test: You're Invited to the Looprail Telegram Group",
           react: TelegramInviteEmail({ telegramLink }),
@@ -77,7 +77,7 @@ program
 
         try {
           const { data, error: resendError } = await resend.emails.send({
-            from: "Looprail <noreply@looprail.xyz>",
+            from: "Looprail <noreply@looprail.co>",
             to: [email],
             subject: "You're Invited to the Looprail Telegram Group",
             react: TelegramInviteEmail({ telegramLink }),

@@ -13,7 +13,7 @@
 >
 > This data is required to authenticate you, process transactions, prevent fraud, and comply with applicable financial regulations.
 > We do NOT access your SMS messages, call logs, contacts, camera, photos, or media files.
-> You may withdraw your consent or request deletion of your data at any time by contacting privacy@looprail.xyz.
+> You may withdraw your consent or request deletion of your data at any time by contacting privacy@looprail.co.
 
 ---
 
@@ -30,9 +30,9 @@ By creating an account and using the Looprail App, you confirm that you have rea
 ## 2. Data Controller & Contact Information
 
 - **Data Controller:** Looprail
-- **Email:** privacy@looprail.xyz
-- **Website:** https://looprail.xyz
-- **Data Protection Contact:** dpo@looprail.xyz
+- **Email:** privacy@looprail.co
+- **Website:** https://looprail.co
+- **Data Protection Contact:** dpo@looprail.co
 
 If you have any questions about this Privacy Policy or wish to exercise your rights, please contact our Data Protection team at the address above. We will respond to all legitimate requests within 30 days.
 
@@ -211,7 +211,7 @@ Depending on your jurisdiction, you have the following rights regarding your per
 - **Right to Withdraw Consent:** Where processing is based on consent, you may withdraw it at any time without affecting the lawfulness of processing before withdrawal.
 - **Right Not to Be Subject to Automated Decision-Making:** You have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal or similarly significant effects concerning you.
 
-To exercise any of these rights, please contact us at privacy@looprail.xyz. We will respond within 30 days. We may need to verify your identity before processing your request.
+To exercise any of these rights, please contact us at privacy@looprail.co. We will respond within 30 days. We may need to verify your identity before processing your request.
 
 **Right to Lodge a Complaint:** If you are dissatisfied with our handling of your personal data, you have the right to lodge a complaint with your national data protection authority. For users in Nigeria, this is the Nigeria Data Protection Commission (NDPC): www.ndpc.gov.ng.
 
@@ -227,7 +227,7 @@ Where our systems make an automated decision that significantly affects you (e.g
 - Express your point of view and contest the decision;
 - Receive an explanation of how the decision was made.
 
-To exercise these rights, contact us at privacy@looprail.xyz.
+To exercise these rights, contact us at privacy@looprail.co.
 
 ---
 
@@ -243,7 +243,7 @@ Firebase Cloud Messaging (FCM) uses device-level tokens to deliver push notifica
 
 Our services are not directed at, and are not intended for use by, individuals under the age of 18. We do not knowingly collect personal data from minors. If you are under 18, you must not use our services or provide us with any personal data.
 
-If we become aware that we have inadvertently collected personal data from a person under 18, we will delete such data as soon as reasonably practicable. If you believe a minor has provided us with personal data, please contact us immediately at privacy@looprail.xyz.
+If we become aware that we have inadvertently collected personal data from a person under 18, we will delete such data as soon as reasonably practicable. If you believe a minor has provided us with personal data, please contact us immediately at privacy@looprail.co.
 
 ---
 
@@ -256,7 +256,7 @@ If you are a California resident, you have specific rights under the California 
 - The right to opt out of the sale or sharing of personal data.
 - The right to non-discrimination for exercising your CCPA rights.
 
-Looprail does not sell or share your personal data with third parties for cross-context behavioural advertising or commercial purposes. To exercise your California rights, contact us at privacy@looprail.xyz.
+Looprail does not sell or share your personal data with third parties for cross-context behavioural advertising or commercial purposes. To exercise your California rights, contact us at privacy@looprail.co.
 
 ---
 
@@ -286,9 +286,9 @@ For users accessing our services from outside Nigeria, we comply with applicable
 If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:
 
 **Looprail Data Protection Team**
-- Email: privacy@looprail.xyz
-- DPO Email: dpo@looprail.xyz
-- Website: https://looprail.xyz
+- Email: privacy@looprail.co
+- DPO Email: dpo@looprail.co
+- Website: https://looprail.co
 - Response Time: Within 30 days of receipt of your request
 
 ---
