@@ -1,19 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { Resend } from "resend";
-import JoinWaitlistEmail from "@/emails/join-waitlist";
 import { google } from "googleapis";
-import { redis } from "@/lib/redis";
-import { createRatelimit } from "@/lib/ratelimit";
-
-const resend = new Resend(process.env.RESEND_API_KEY);
-
-const ratelimit = createRatelimit(redis, {
-  limit: 5, // 5 requests per 10 seconds
-  windowMs: 10_000,
-  prefix: "ratelimit:join-waitlist",
-});
-
-const WAITLIST_EMAIL_KEY = "waitlist_emails";
 
 // Function to add user data to Google Sheet
 async function addToGoogleSheet(data: {
@@ -34,7 +20,7 @@ async function addToGoogleSheet(data: {
     console.error(
       "Google Sheet environment variables are not set. Please provide GOOGLE_SERVICE_ACCOUNT_EMAIL, GOOGLE_PRIVATE_KEY, and GOOGLE_SHEET_ID.",
     );
-    return;
+    throw new Error("Google Sheet environment variables are not set");
   }
 
   const auth = new google.auth.GoogleAuth({
@@ -49,29 +35,19 @@ async function addToGoogleSheet(data: {
 
   const values = [[data.email, data.firstName, data.ip, data.date, data.time]];
 
-  try {
-    const response = await sheets.spreadsheets.values.append({
-      spreadsheetId: GOOGLE_SHEET_ID,
-      range: "Sheet1", // Assuming 'Sheet1' is your worksheet name. Adjust if different.
-      valueInputOption: "USER_ENTERED",
-      requestBody: {
-        values,
-      },
-    });
-    console.log("Successfully added row to Google Sheet:", response.data);
-  } catch (error) {
-    console.error("Error adding row to Google Sheet:", error);
-  }
+  const response = await sheets.spreadsheets.values.append({
+    spreadsheetId: GOOGLE_SHEET_ID,
+    range: "Sheet1", // Assuming 'Sheet1' is your worksheet name. Adjust if different.
+    valueInputOption: "USER_ENTERED",
+    requestBody: {
+      values,
+    },
+  });
+  console.log("Successfully added row to Google Sheet:", response.data);
 }
 
 export async function POST(req: NextRequest) {
   const ip = req.headers.get("x-forwarded-for") ?? "127.0.0.1";
-
-  const { success } = await ratelimit.limit(ip);
-
-  if (!success) {
-    return NextResponse.json({ error: "Too many requests" }, { status: 429 });
-  }
 
   const { email, firstName } = await req.json();
 
@@ -104,37 +80,12 @@ export async function POST(req: NextRequest) {
   }
 
   try {
-    // Check if email already exists in the waitlist
-    const emailExists = await redis.sismember(WAITLIST_EMAIL_KEY, email);
-    if (emailExists) {
-      console.log(`Email ${email} already in waitlist. Skipping.`);
-      return NextResponse.json({ message: "You have already joined the waitlist!" });
-    }
-
     const now = new Date();
     const date = now.toLocaleDateString();
     const time = now.toLocaleTimeString();
 
     // Add to Google Sheet
     await addToGoogleSheet({ email, firstName, ip, date, time });
-
-    // Add email to Redis waitlist
-    await redis.sadd(WAITLIST_EMAIL_KEY, email);
-    console.log(`Added email ${email} to Redis waitlist.`);
-
-    // Send welcome email
-    const { data, error: resendError } = await resend.emails.send({
-      from: "Looprail <noreply@looprail.co>",
-      to: email,
-      subject: "Stop Losing 7.9% of Your Money. You’re Next.",
-      react: JoinWaitlistEmail({ firstName }),
-    });
-
-    if (resendError) {
-      console.error("Resend email sending failed:", resendError);
-    } else {
-      console.log("Resend email sent successfully:", data);
-    }
 
     return NextResponse.json({ message: "Successfully joined the waitlist!" });
   } catch (error) {
