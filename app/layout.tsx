@@ -1,24 +1,68 @@
 import type { Metadata } from "next";
-import { Fustat, DM_Sans, Instrument_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
-const fustat = Fustat({
+const fustat = localFont({
   variable: "--font-fustat",
-  subsets: ["latin"],
+  display: "swap",
+  src: [
+    {
+      path: "./fonts/fustat-latin-400-normal.woff2",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "./fonts/fustat-latin-500-normal.woff2",
+      weight: "500",
+      style: "normal",
+    },
+    {
+      path: "./fonts/fustat-latin-600-normal.woff2",
+      weight: "600",
+      style: "normal",
+    },
+    {
+      path: "./fonts/fustat-latin-700-normal.woff2",
+      weight: "700",
+      style: "normal",
+    },
+    {
+      path: "./fonts/fustat-latin-800-normal.woff2",
+      weight: "800",
+      style: "normal",
+    },
+  ],
 });
 
-const dm_sans = DM_Sans({
+const dm_sans = localFont({
   variable: "--font-dm-sans",
-  subsets: ["latin"],
-  weight: ["500", "600"],
+  display: "swap",
+  src: [
+    {
+      path: "./fonts/dm-sans-latin-500-normal.woff2",
+      weight: "500",
+      style: "normal",
+    },
+    {
+      path: "./fonts/dm-sans-latin-600-normal.woff2",
+      weight: "600",
+      style: "normal",
+    },
+  ],
 });
 
-const instrumentSans = Instrument_Sans({
+const instrumentSans = localFont({
   variable: "--font-instrument-sans",
-  subsets: ["latin"],
-  weight: "500",
+  display: "swap",
+  src: [
+    {
+      path: "./fonts/instrument-sans-latin-500-normal.woff2",
+      weight: "500",
+      style: "normal",
+    },
+  ],
 });
 
 export const metadata: Metadata = {
@@ -51,9 +95,7 @@ export default function RootLayout({
         className={`${fustat.variable} ${dm_sans.variable} ${instrumentSans.variable} antialiased font-fustat overflow-x-hidden`}
       >
         <Header />
-        <div className="overflow-hidden">
-        {children}
-        </div>
+        <div className="overflow-hidden">{children}</div>
         <Footer />
       </body>
     </html>
