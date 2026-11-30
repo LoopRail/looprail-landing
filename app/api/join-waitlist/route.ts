@@ -2,25 +2,15 @@ import { NextRequest, NextResponse } from "next/server";
 import { Resend } from "resend";
 import JoinWaitlistEmail from "@/emails/join-waitlist";
 import { google } from "googleapis";
-import { Redis } from "@upstash/redis";
-import { Ratelimit } from "@upstash/ratelimit";
+import { redis } from "@/lib/redis";
+import { createRatelimit } from "@/lib/ratelimit";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
-const redis = new Redis({
-  url: process.env.UPSTASH_REDIS_REST_URL!,
-  token: process.env.UPSTASH_REDIS_REST_TOKEN!,
-});
-
-const ratelimit = new Ratelimit({
-  redis: redis,
-  limiter: Ratelimit.slidingWindow(5, "10 s"), // 5 requests per 10 seconds
-  analytics: true,
-  /**
-   * Optional: A key prefix for the ratelimit. By default it's the current
-   * directory name.
-   */
-  prefix: "@upstash/ratelimit",
+const ratelimit = createRatelimit(redis, {
+  limit: 5, // 5 requests per 10 seconds
+  windowMs: 10_000,
+  prefix: "ratelimit:join-waitlist",
 });
 
 const WAITLIST_EMAIL_KEY = "waitlist_emails";

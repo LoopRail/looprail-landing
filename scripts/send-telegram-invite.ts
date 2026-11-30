@@ -3,23 +3,17 @@ import dotenv from "dotenv";
 import { program } from "commander";
 import { Resend } from "resend";
 import TelegramInviteEmail from "../emails/telegram-invite";
-import { Redis } from "@upstash/redis";
-import { Ratelimit } from "@upstash/ratelimit";
+import { redis } from "../lib/redis";
+import { createRatelimit } from "../lib/ratelimit";
 
 dotenv.config();
 
 
 const resend = new Resend(process.env.RESEND_API_KEY!);
 
-const redis = new Redis({
-  url: process.env.UPSTASH_REDIS_REST_URL!,
-  token: process.env.UPSTASH_REDIS_REST_TOKEN!,
-});
-
-const ratelimit = new Ratelimit({
-  redis: redis,
-  limiter: Ratelimit.slidingWindow(2, "60 s"), // 2 requests per 60 seconds
-  analytics: true,
+const ratelimit = createRatelimit(redis, {
+  limit: 2, // 2 requests per 60 seconds
+  windowMs: 60_000,
   prefix: "send_invite_ratelimit",
 });
 
@@ -93,6 +87,8 @@ program
     } catch (error) {
       console.error("Error sending invitations:", error);
       process.exit(1);
+    } finally {
+      await redis.quit();
     }
   });
 
